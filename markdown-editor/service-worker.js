@@ -1,4 +1,4 @@
-const CACHE_NAME = 'evey-md-v4';
+const CACHE_NAME = 'evey-md-v5';
 const ASSETS = ['./', './index.html', './manifest.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(ASSETS)));
